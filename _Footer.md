@@ -1,0 +1,1 @@
+EDBC を使って、放送大学の三つの講義を同時に録画する時に、録画ファイルがおかしくなり、失敗ファイルが作られます。![](https://user-images.githubusercontent.com/8512111/41351337-ffca97b2-6f50-11e8-9c28-4cb0b97eb47d.png)
